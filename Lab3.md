@@ -41,5 +41,5 @@ We we're unable to implement the Watson Text-To-Speech service.  Also, buttons a
 # References
 
 tutorial-II source code (from class) <br>
-https://www.youtube.com/watch?v=3ZkGUI6KNHY
+https://www.youtube.com/watch?v=3ZkGUI6KNHY <br>
 https://www.w3schools.com/
