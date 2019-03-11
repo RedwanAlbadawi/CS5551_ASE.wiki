@@ -9,7 +9,7 @@ It was new thing for me making my own command. it's kinda different using json a
 
 # Source Code
 
-## Command
+## Commands
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Commands1.PNG)
 
