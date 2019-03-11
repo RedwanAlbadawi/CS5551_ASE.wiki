@@ -11,27 +11,27 @@ It was new thing for me making my own command. it's kinda different using json a
 
 ## Commands
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Commands1.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Commands1.PNG)
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Commands2.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Commands2.PNG)
 
 ## Get all customers using fetchCustomers
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Parse%20through%20customer-data.json%20file.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Parse%20through%20customer-data.json%20file.PNG)
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Get%20all%20customers%20using%20fetchCustomers.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Get%20all%20customers%20using%20fetchCustomers.PNG)
 
 ## update a customer
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Update%20a%20customer%20by%20detail%20%5Bid%5D%20and%20attribute.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Update%20a%20customer%20by%20detail%20%5Bid%5D%20and%20attribute.PNG)
 
 ## Adding a new customer
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Adding%20a%20new%20customer.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Adding%20a%20new%20customer.PNG)
 
 ## Remove a customer
 
-![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Remove%20a%20customer%20by%20detail%20%5Bid%2C%20first%20name%2C%20last%20name%2C%20email%5D%20and%20attribute.PNG)
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPics/Remove%20a%20customer%20by%20detail%20%5Bid%2C%20first%20name%2C%20last%20name%2C%20email%5D%20and%20attribute.PNG)
 
 
 # Limitations
