@@ -1,0 +1,40 @@
+# Objective
+
+Create a new CRUD API for Customers data with 
+some fields like customer_id, customer_name, customer_email etc. Create methods for adding a new customer, listing all the customers, updating a customer and deleting a customer.
+
+# Features Steps
+
+It was new thing for me making my own command. it's kinda different using json array after using database for a while.     
+
+# Source Code
+
+## Command
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Commands1.PNG)
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Commands2.PNG)
+
+## Get all customers using fetchCustomers
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Parse%20through%20customer-data.json%20file.PNG)
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Get%20all%20customers%20using%20fetchCustomers.PNG)
+
+## update a customer
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Update%20a%20customer%20by%20detail%20%5Bid%5D%20and%20attribute.PNG)
+
+## Adding a new customer
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Adding%20a%20new%20customer.PNG)
+
+## Remove a customer
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab6/WikiPic/Remove%20a%20customer%20by%20detail%20%5Bid%2C%20first%20name%2C%20last%20name%2C%20email%5D%20and%20attribute.PNG)
+
+
+# Limitations
+
+it is Json array not a database no primary key  
+
