@@ -23,3 +23,13 @@ Below shows another test of this application for a new user:
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/second-test-login.png)
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/second-test-details.png)
+
+This application contains the home.pug and user.pug views:
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/home_pug.png)
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/user.pug.png)
+
+styles.css and bootstrap.min.css are the stylesheets referenced in the pug files which are located in the public folder.  The public folder is used by express as well (app.use(express.static('public'));).  The background image is also loaded from the public folder:
+
+![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/css.png)
