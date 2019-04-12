@@ -1,6 +1,6 @@
 # Objective
 
-Create a register and user details page using PUG template engine.  When a user registers store their cookie and retrieve their information on click of profile button.  User express.static() to load CCS files for page formatting.
+Create a register and user details page using PUG template engine.  When a user registers store their cookie and retrieve their information on click of profile button.  Use express.static() to load CCS files for page formatting.
 
 # Home Page
 
