@@ -10,7 +10,7 @@ The home page contains a register form where the user can input their email and 
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/login-user-console.png)
 
-Then, the user can click the 'profile' button which gets the cookie stored in express to display their details:
+Then, the user can click the 'profile' button which gets the cookie stored in express and renders the user.pug view to display their details:
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/user-details-cookie.png)
 
