@@ -30,6 +30,10 @@ This application contains the home.pug and user.pug views:
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/user.pug.png)
 
-styles.css and bootstrap.min.css are the stylesheets referenced in the pug files which are located in the public folder.  The public folder is used by express as well (app.use(express.static('public'));).  The background image is also loaded from the public folder:
+styles.css and bootstrap.min.css are the stylesheets referenced in the PUG files which are located in the public folder.  The public folder is used by express as well (app.use(express.static('public'));).  The background image is also loaded from the public folder:
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab9/Documentation/css.png)
+
+# Outcome
+
+I found the pug views very easy to stand up along with the CSS.  It was rather easy to set up the routes and render the views as expected.  I did struggle a little with the cookie portion as I was initially overthinking the process.  I didn't find it too difficult to set and get the cookie but was having a hard time determining how to pass it to the user PUG view.  Once i figured out that it could be added to res.render (res.render('user', {details: req.cookies.cookie});) I was able to finish my lab.
