@@ -34,7 +34,7 @@ Update package.json file with details from step 4:
 
 ## Step 6
 
-Update index.js file to scan for a port instead of being hardcoded to port 300:
+Update index.js file to scan for a port instead of being hardcoded to port 3000:
 
 ![](https://github.com/RedwanAlbadawi/CS5551_ASE/blob/master/lab10/documentation/index_js_port_scan.png)
 
