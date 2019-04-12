@@ -76,5 +76,4 @@ https://bmr-lab10.herokuapp.com/
 
 # Outcome
 
-Deploying my project to Heroku was very straight forward and simple.  I followed the steps above and only had 1 issue.  I initially named the procfile with a lowercase p.  Using heroku logs --tail gave me an error stating this should be rename with an uppercase P (Procfile).  Once I updated this and pushed the changes to the master my application was working as expected.
-
+Deploying my project to Heroku was very straight forward and simple.  I followed the steps above and only had 1 issue.  I initially named the procfile with a lowercase p.  Using '_heroku logs --tail_' gave me an error stating this should be renamed with an uppercase P (Procfile).  Once I updated this and pushed the changes to the master my application was working as expected.
